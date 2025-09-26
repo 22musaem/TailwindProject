@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer utilities {
+
+  @media (min-width:320px) and (max-width:424px) {
+    .main-section .story-circle .each-story:nth-child(n+4) {
+      display: none;
+    }
+  }
+
+  @media (min-width:425px) and (max-width:540px) {
+    .main-section .story-circle .each-story:nth-child(n+5) {
+      display: none;
+    }
+  }
+
+  @media (min-width:541px) and (max-width:600px) {
+    .main-section .story-circle .each-story:nth-child(n+6) {
+      display: none;
+    }
+  }
+
+  @media (min-width:601px) and (max-width:700px) {
+    .main-section .story-circle .each-story:nth-child(n+3) {
+      display: none;
+    }
+  }
+
+
+  @media (min-width:701px) and (max-width:767px) {
+    .main-section .story-circle .each-story:nth-child(n+4) {
+      display: none;
+    }
+  }
+
+  @media (min-width:768px) and (max-width:830px) {
+    .main-section .story-circle .each-story:nth-child(n+5) {
+      display: none;
+    }
+  }
+
+  @media (min-width:831px) and (max-width:991px) {
+    .main-section .story-circle .each-story:nth-child(n+6) {
+      display: none;
+    }
+  }
+
+  @media (min-width:992px) and (max-width:1100px) {
+    .main-section .story-circle .each-story:nth-child(n+7) {
+      display: none;
+    }
+  }
+
+  @media (min-width:1101px) and (max-width:1199px) {
+    .main-section .story-circle .each-story:nth-child(n+8) {
+      display: none;
+    }
+  }
+
+  @media (min-width:1200px) and (max-width:1300px) {
+    .main-section .story-circle .each-story:nth-child(n+9) {
+      display: none;
+    }
+  }
+
+  @media (min-width:1301px) and (max-width:1350px) {
+    .main-section .story-circle .each-story:nth-child(n+10) {
+      display: none;
+    }
+  }
+
+
+  @media (min-width:1351px) and (max-width:1420px) {
+    .main-section .story-circle .each-story:nth-child(n+11) {
+      display: none;
+    }
+  }
+
+  @media (min-width:1421px) and (max-width:1500px) {
+    .main-section .story-circle .each-story:nth-child(n+12) {
+      display: none;
+    }
+  }
+
+
+
+  @media (min-width: 320px) and (max-width: 475px) {
+    .header {
+      flex-direction: column;
+      row-gap: 20px;
+    }
+
+    .header .left-part input {
+      width: 100%;
+    }
+
+    .header.right-part {
+      column-gap: 15px;
+    }
+
+    .header .right-part button {
+      width: 50%;
+      padding-left: 10px;
+      font-size: 15px;
+    }
+
+  }
+
+
+  @media (min-width: 476px) and (max-width: 600px) {
+    .header {
+      column-gap: 10px;
+    }
+
+    .header .left-part input {
+      width: 100%;
+    }
+
+    .header .right-part button {
+      font-size: 15px;
+      padding-left: 19px;
+
+
+    }
+  }
+
+
+  @media (min-width: 320px) and (max-width: 600px) {
+
+    body {
+      /* padding-top: 677.43px; */
+    }
+
+    /* sidebar styles */
+    .sidebar {
+      left: 0;
+      top: 0;
+      bottom: unset;
+      width: 100%;
+      padding-bottom: 20px;
+      z-index: 100000;
+      position: unset;
+    }
+
+
+    /* main section styles */
+    .main-section {
+      padding-left: 20px;
+    }
+
+    /* .sidebar .sidebarContainer {}
+
+    .sidebar .sidebarContainer .instLogo {}
+
+    .sidebar .sidebarContainer .instLogo img {}
+
+    .sidebar .sidebarContainer .profileInfo {}
+
+    .sidebar .sidebarContainer .profileInfo .profile-img {}
+
+    .sidebar .sidebarContainer .profileInfo .profile-img img {}
+
+    .sidebar .sidebarContainer .profileInfo .profileName {}
+
+    .sidebar .sidebarContainer .profileInfo .profileName .name-verification {}
+
+    .sidebar .sidebarContainer .profileInfo .profileName .name-verification span {}
+
+    .sidebar .sidebarContainer .profileInfo .profileName .name-verification img {}
+
+    .sidebar .sidebarContainer .profileInfo .profileName span {}
+
+    .sidebar .sidebarContainer .profileInfo .subscribers {}
+
+    .sidebar .sidebarContainer .profileInfo .subscribers .same {}
+
+    .sidebar .sidebarContainer .profileInfo .subscribers .same p {}
+ */
+
+    /* Navigations */
+
+    .sidebar .list {}
+
+    .sidebar .list {}
+
+    .sidebar .list .list-items {}
+
+    .sidebar .list .list-items i {}
+
+    .sidebar .list .list-items p {}
+  }
+
+
+
+
+  @media (min-width: 601px) and (max-width: 767px) {
+    .header {
+      flex-direction: column;
+      row-gap: 20px;
+    }
+
+    .header .left-part input {
+      width: 100%;
+    }
+
+    .header .right-part button {
+      font-size: 15px;
+      padding-left: 19px;
+    }
+  }
+
+
+  @media (min-width: 768px) and (max-width: 991px) {
+
+    .header .left-part input {
+      width: 100%;
+    }
+
+    .header .right-part button {
+      padding-left: 10px;
+      font-size: 15px;
+    }
+  }
+
+
+
+
+  @media (min-width: 320px) and (max-width: 374px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr;
+    }
+
+    .main-section .post-container-holder {}
+
+  }
+
+
+  @media (min-width: 375px) and (max-width: 424px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr;
+    }
+
+    .main-section .post-container-holder {
+      padding: 0 15px;
+    }
+
+  }
+
+  @media (min-width: 425px) and (max-width: 500px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr;
+    }
+
+    .main-section .post-container-holder {
+      padding: 0 45px;
+    }
+
+  }
+
+  @media (min-width: 501px) and (max-width: 600px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr;
+    }
+
+    .main-section .post-container-holder {
+      padding: 0 75px;
+    }
+
+  }
+
+
+  @media (min-width: 601px) and (max-width: 767px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr;
+    }
+
+    .main-section .post-container-holder {}
+
+  }
+
+  @media (min-width: 768px) and (max-width: 868px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr;
+    }
+
+    .main-section .post-container-holder {
+      padding: 0 55px;
+    }
+
+  }
+
+  @media (min-width: 869px) and (max-width: 991px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr;
+    }
+
+    .main-section .post-container-holder {
+      padding: 0 75px;
+    }
+
+  }
+
+  @media (min-width: 992px) and (max-width: 1199px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr 1fr;
+    }
+
+
+
+  }
+
+
+  @media (min-width: 1200px) and (max-width: 1480px) {
+    .main-section .post-container-holder .posts {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+
+  }
+}

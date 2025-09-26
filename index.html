@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project</title>
+  <link rel="stylesheet" href="./src/output.css">
+  <link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="bg-customColor1 font-customFontfam1">
+
+  <main>
+    <!-- Sidebar -->
+    <section class="sidebar bg-customColor2 fixed left-0 top-0 bottom-0 w-customWidth1">
+      <div class="sidebarContainer">
+        <!-- logo -->
+        <div class="instLogo p-5">
+          <img class="w-customWidth2" src="./img/insta-logo.png">
+        </div>
+        <!-- profile informs -->
+        <div class="profileInfo flex flex-col items-center gap-y-4 px-5">
+          <!-- profile img -->
+          <div
+            class="profile-img w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+            <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/profile-2.jpeg">
+          </div>
+
+          <!-- profileName -->
+          <div class="profileName text-white flex flex-col items-center">
+            <div class="name-verification flex gap-x-1 items-center">
+              <span class="font-bold text-lg tracking-wide">Jainy loe</span>
+              <img class="w-5 h-5" src="./img/verify.png">
+            </div>
+
+            <span class="text-customFontSize1">@jainyloe</span>
+          </div>
+
+          <!-- subscribers -->
+          <div class="subscribers text-white flex w-full justify-between">
+            <!-- posts -->
+            <div class="same posts flex flex-col items-center">
+              <p>89</p>
+              <p>Posts</p>
+            </div>
+            <!-- followers -->
+            <div class="same followers flex flex-col items-center">
+              <p>123M</p>
+              <p>Followers</p>
+            </div>
+            <!-- following -->
+            <div class="same following flex flex-col items-center">
+              <p>14</p>
+              <p>Following</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigations -->
+      <ul class="list flex flex-col text-customFontSize1 gap-y-4 mt-8 pl-5">
+        <li class="list-items flex text-customColor3 items-center gap-x-4 border-r-4 border-customColor3 ">
+          <i class="fa-solid fa-layer-group"></i>
+          <p>Feed</p>
+        </li>
+
+        <li
+          class="list-items flex text-white hover:text-customColor3 hover:border-r-4 hover:border-customColor3 items-center gap-x-4 transition-colors duration-300 ease-linear">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <p>Explore</p>
+        </li>
+
+        <li
+          class="list-items flex text-white hover:text-customColor3 hover:border-r-4 hover:border-customColor3 items-center gap-x-4 transition-colors duration-300 ease-linear">
+          <i class="fa-regular fa-bell"></i>
+          <p>Notifications</p>
+        </li>
+
+        <li
+          class="list-items flex text-white hover:text-customColor3 hover:border-r-4 hover:border-customColor3 items-center gap-x-4 transition-colors duration-300 ease-linear">
+          <i class="fa-regular fa-message"></i>
+          <p>Messages</p>
+        </li>
+
+        <li
+          class="list-items flex text-white hover:text-customColor3 hover:border-r-4 hover:border-customColor3 items-center gap-x-4 transition-colors duration-300 ease-linear">
+          <i class="fa-regular fa-paper-plane"></i>
+          <p>Direct</p>
+        </li>
+
+        <li
+          class="list-items flex text-white hover:text-customColor3 hover:border-r-4 hover:border-customColor3 items-center gap-x-4 transition-colors duration-300 ease-linear">
+          <i class="fa-solid fa-chart-simple"></i>
+          <p>Stats</p>
+        </li>
+
+        <li
+          class="list-items flex text-white hover:text-customColor3 hover:border-r-4 hover:border-customColor3 items-center gap-x-4 transition-colors duration-300 ease-linear">
+          <i class="fa-solid fa-gear"></i>
+          <p>Settings</p>
+        </li>
+
+        <li
+          class="list-items flex text-white hover:text-customColor3 hover:border-r-4 hover:border-customColor3 items-center gap-x-4 transition-colors duration-300 ease-linear">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <p>Logout</p>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- Main Section -->
+    <section class="main-section pl-80 pr-5 py-5">
+      <!-- header -->
+      <div class="header flex justify-between">
+        <div class="left-part flex text-white items-center">
+          <div
+            class="h-customHeight3 bg-customColor2 flex items-center rounded-l-customRadius1 pl-customPadding1 pr-customPadding1 text-sm">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+          <input type="text" placeholder="Search"
+            class="bg-customColor2 rounded-r-customRadius1 h-customHeight3 w-customWidth5">
+        </div>
+
+        <div class="right-part text-xl text-white flex items-center gap-x-4">
+          <i class="fa-regular fa-bell"></i>
+          <i class="fa-regular fa-message"></i>
+          <button
+            class="bg-gradient-to-r from-customColor3 to-customColor4 pl-customPadding2 pr-customPadding1 py-customPadding1 text-customFontSize1 rounded-customRadius1">
+            <i class="fa-solid fa-circle-plus mr-3 text-customColor5"></i>
+            Add Photos</button>
+        </div>
+      </div>
+
+
+      <!-- Stories -->
+      <div class="stories text-white flex justify-between mt-9">
+        <p class="text-customFontSize2 font-bold tracking-customSpacing1">Stories</p>
+
+        <div class="watchAll flex items-center gap-x-customGap">
+          <i class="fa-solid fa-circle-play text-xl"></i>
+          <p class="tracking-customSpacing1">Watch all</p>
+        </div>
+      </div>
+
+      <div class="story-circle flex gap-x-5 justify-center mt-9">
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-white flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/profile-2.jpeg">
+          <div
+            class="overlay w-customWidth4 h-customHeight2 absolute rounded-full bg-[hsla(0,0%,25%,0.7)] text-white flex justify-center items-center">
+            <i class="fa-solid fa-plus"></i>
+          </div>
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/1.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/2.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/3.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/4.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/5.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/6.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/7.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/8.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/1.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/3.jpeg">
+        </div>
+
+        <div
+          class="each-story w-customWidth3 h-customHeight1 rounded-full outline outline-customOutline1 outline-customColor3 flex justify-center items-center">
+          <img class="h-customHeight2 w-customWidth4 object-cover rounded-full" src="./img/6.jpeg">
+        </div>
+      </div>
+
+
+      <!-- Feed -->
+      <div class="feed text-white flex justify-between mt-6">
+        <p class="text-customFontSize2 font-bold tracking-customSpacing1">Feed</p>
+
+        <div class="watchAll flex items-center gap-x-3">
+          <p class="font-bold">Latest</p>
+          <p class="tracking-customSpacing1">Popular</p>
+        </div>
+      </div>
+
+      <!-- posts grid -->
+      <div class="post-container-holder">
+        <div class="posts grid grid-cols-4 gap-4 mt-3">
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/post1.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/post1.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">Jimmy S</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">74.8k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">1.9k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/post2.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/post2.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">Grace A</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">54.2k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">3.4k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/post3.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/post3.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">Emily D</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">21.8k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">5.4k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/3.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/3.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">James B</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">84.8k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">7.2k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/4.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/4.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">David D</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">14.6k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">1.5k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/5.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/5.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">Henry M</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">43.8k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">3.3k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/6.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/6.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">Simon J</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">61.2k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">2.2k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="post-bg bg-customColor2 h-full p-customPadding3 rounded-xl">
+            <div class="post flex flex-col gap-y-2">
+              <img class="h-customHeight6 w-full object-cover rounded-xl" src="./img/7.jpeg">
+              <div class="bottom-side text-white flex justify-between">
+                <!-- left side -->
+                <div class="left flex items-center gap-x-2">
+                  <div
+                    class="w-8 h-8 rounded-full outline outline-2 outline-customColor3 flex justify-center items-center">
+                    <img class="h-customHeight5 w-customWidth6 object-cover rounded-full" src="./img/7.jpeg">
+                  </div>
+                  <p class="font-bold tracking-wider text-xs">Brian A</p>
+                </div>
+
+                <!-- right side -->
+                <div class="right flex gap-x-2">
+                  <!-- likes -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-heart text-xl"></i>
+                    <p class="text-customFontSize4">55.4k</p>
+                  </div>
+
+                  <!-- comments -->
+                  <div class="likes flex items-center gap-x-2">
+                    <i class="fa-regular fa-comment text-xl"></i>
+                    <p class="text-customFontSize4">6.k</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+    </section>
+  </main>
+
+
+
+  <script src="https://kit.fontawesome.com/b3cea5421c.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
